@@ -1,0 +1,11 @@
+{
+  "name": "doable",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Mobile-first to-do PWA with ChatGPT/Claude import and export.",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "start": "python3 -m http.server 8080 --directory app"
+  }
+}
